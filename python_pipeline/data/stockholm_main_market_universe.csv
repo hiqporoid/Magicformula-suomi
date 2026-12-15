@@ -9,7 +9,6 @@ ACAD,AcadeMedia AB,Unknown,STO,SW
 ACARIX,Acarix AB,Unknown,STO,SW
 ACAST,Acast AB,Unknown,STO,SW
 ACCON,Acconeer AB,Unknown,STO,SW
-ACE,Ascelia Pharma AB,Unknown,STO,SW
 ACOU,AcouSort AB,Unknown,STO,SW
 ACRI-A,Acrinova AB ser. A,Unknown,STO,SW
 ACRI-B,Acrinova AB ser. B,Unknown,STO,SW
@@ -57,6 +56,7 @@ ARP,Arctic Paper S.A.,Unknown,STO,SW
 ARPL,Arla Plast AB,Unknown,STO,SW
 ASKER,Asker Healthcare Group AB,Unknown,STO,SW
 ASMDEE-B,Asmodee Group AB ser. B,Unknown,STO,SW
+ASSA-B,ASSA ABLOY AB ser. B,Unknown,STO,SW
 ATCO-A,Atlas Copco AB ser. A,Unknown,STO,SW
 ATCO-B,Atlas Copco AB ser. B,Unknown,STO,SW
 ATIC,Actic Group AB,Unknown,STO,SW
@@ -100,7 +100,6 @@ BIOEX,Bioextrax AB,Unknown,STO,SW
 BIOG-B,BioGaia AB ser. B,Unknown,STO,SW
 BIOVIC-B,Biovica International AB ser. B,Unknown,STO,SW
 BLINC-B,BlincVision AB ser. B,Unknown,STO,SW
-BLUE,"BLUE.ST,0P00019GES,235188",Unknown,STO,SW
 BMAX,Byggmax Group AB,Unknown,STO,SW
 BMC,Brock Milton Capital AB,Unknown,STO,SW
 BOAT,Nimbus Group AB,Unknown,STO,SW
@@ -115,7 +114,6 @@ BONG,Bong AB,Unknown,STO,SW
 BOOZT,Boozt AB,Unknown,STO,SW
 BORG,Björn Borg AB,Unknown,STO,SW
 BOTX,Botnia Gold AB,Unknown,STO,SW
-BOUL,Boule Diagnostics AB,Unknown,STO,SW
 BRAIN,BrainCool AB,Unknown,STO,SW
 BRAV,Bravida Holding AB,Unknown,STO,SW
 BRAVE,Kinda Brave Entertainment Group,Unknown,STO,SW
@@ -126,7 +124,6 @@ BULTEN,Bulten AB,Unknown,STO,SW
 BURE,Bure Equity AB,Unknown,STO,SW
 BUSER,Bambuser AB,Unknown,STO,SW
 BUY,Sweden BuyersClub AB,Unknown,STO,SW
-BWEO,"BWEO.ST,0P0001JBKQ,100",Unknown,STO,SW
 BYGGP,ByggPartner Gruppen AB,Unknown,STO,SW
 CAG,CAG Group AB,Unknown,STO,SW
 CALVIK,Calviks AB,Unknown,STO,SW
@@ -182,7 +179,6 @@ DIST,DistIT AB,Unknown,STO,SW
 DLAB,Dlaboratory Sweden AB,Unknown,STO,SW
 DMXSE-SDB,District Metals Corporation,Unknown,STO,SW
 DMYD-B,Diamyd Medical AB ser. B,Unknown,STO,SW
-DNBO,"DNBO.ST,0P0000EGIK,76",Unknown,STO,SW
 DOM,Dometic Group AB,Unknown,STO,SW
 DONE,Done.ai Group AB,Unknown,STO,SW
 DORMY,Dormy Corporation AB,Unknown,STO,SW
@@ -225,7 +221,6 @@ EQL,EQL Pharma AB,Unknown,STO,SW
 EQT,EQT AB,Unknown,STO,SW
 ERIC-A,"Ericsson, Telefonab. L M ser. A",Unknown,STO,SW
 ERIC-B,"Ericsson, Telefonab. L M ser. B",Unknown,STO,SW
-ERMA,Enorama Pharma AB,Unknown,STO,SW
 ESGR-B,ES Group AB ser. B,Unknown,STO,SW
 ESSITY-A,Essity AB ser. A,Unknown,STO,SW
 ESSITY-B,Essity AB ser. B,Unknown,STO,SW
@@ -264,7 +259,6 @@ GENO,Genovis AB,Unknown,STO,SW
 GETI-B,Getinge AB ser. B,Unknown,STO,SW
 GGEO,Guideline Geo AB,Unknown,STO,SW
 GIG-SDB,GiG Software PLC,Unknown,STO,SW
-GIGA,Gigasun AB,Unknown,STO,SW
 GOMX,GomSpace Group AB,Unknown,STO,SW
 GOTL-A,Rederiaktiebolaget Gotland ser.,Unknown,STO,SW
 GOTL-B,Rederiaktiebolaget Gotland ser.,Unknown,STO,SW
@@ -280,7 +274,6 @@ HAKI-A,HAKI Safety AB ser. A,Unknown,STO,SW
 HAKI-B,HAKI Safety AB ser. B,Unknown,STO,SW
 HANZA,HANZA AB,Unknown,STO,SW
 HASKO-B,Hasko Invest AB (publ),Unknown,STO,SW
-HAUTOO,"HAUTOO.ST,0P0001OZ21,5317",Unknown,STO,SW
 HAV-B,Havsfrun Investment AB ser. B,Unknown,STO,SW
 HAYPP,Haypp Group AB,Unknown,STO,SW
 HEART,Scandinavian Real Heart AB,Unknown,STO,SW
@@ -297,7 +290,6 @@ HNSA,Hansa Biopharma AB,Unknown,STO,SW
 HOFI,Hoist Finance AB,Unknown,STO,SW
 HOLM-A,Holmen AB ser. A,Unknown,STO,SW
 HOLM-B,Holmen AB ser. B,Unknown,STO,SW
-HPOL-B,HEXPOL AB ser. B,Unknown,STO,SW
 HTRO,Hexatronic Group AB,Unknown,STO,SW
 HUFV-A,Hufvudstaden AB ser. A,Unknown,STO,SW
 HUMBLE,Humble Group AB,Unknown,STO,SW
@@ -309,6 +301,7 @@ IDLDX,IDL Diagnostics AB,Unknown,STO,SW
 IDUN-B,Idun Industrier AB ser. B,Unknown,STO,SW
 IMMU,Mendus AB,Unknown,STO,SW
 IMPC,Impact Coatings AB,Unknown,STO,SW
+INCOAX,InCoax Networks AB,Unknown,STO,SW
 INDT,Indutrade AB,Unknown,STO,SW
 INDU-A,"Industrivärden, AB ser. A",Unknown,STO,SW
 INDU-C,"Industrivärden, AB ser. C",Unknown,STO,SW
@@ -336,6 +329,7 @@ IZAFE-B,iZafe Group AB ser. B,Unknown,STO,SW
 JM,JM AB,Unknown,STO,SW
 JOMA,John Mattson Fastighetsföretag,Unknown,STO,SW
 K2A-B,K2A Knaust & Andersson Fastighe,Unknown,STO,SW
+K2A-PREF,K2A Knaust & Andersson Fastighe,Unknown,STO,SW
 K33,K33 AB,Unknown,STO,SW
 KABE-B,KABE Group AB ser. B,Unknown,STO,SW
 KAMBI,Kambi Group Plc,Unknown,STO,SW
@@ -343,7 +337,6 @@ KAPIAB,Kallebäck Property Invest AB,Unknown,STO,SW
 KAR,Karnov Group AB,Unknown,STO,SW
 KARNEL-B,Karnell Group AB ser. B,Unknown,STO,SW
 KBC,KB Components AB,Unknown,STO,SW
-KCCO,KCCO,Unknown,STO,SW
 KEBNI-B,KebNi AB ser. B,Unknown,STO,SW
 KENH,Kentima Holding AB,Unknown,STO,SW
 KEOC,Keo Capital AB,Unknown,STO,SW
@@ -397,7 +390,6 @@ MODEL,Modelon AB,Unknown,STO,SW
 MOMENT,Moment Group AB,Unknown,STO,SW
 MORROW,Morrow Bank AB,Unknown,STO,SW
 MSAB-B,Micro Systemation AB B,Unknown,STO,SW
-MSON-A,Midsona AB ser. A,Unknown,STO,SW
 MSON-B,Midsona AB ser. B,Unknown,STO,SW
 MTG-A,Modern Times Group MTG AB ser.,Unknown,STO,SW
 MTG-B,Modern Times Group MTG AB ser.,Unknown,STO,SW
@@ -425,6 +417,7 @@ NEXAM,Nexam Chemical Holding AB,Unknown,STO,SW
 NFGAB,Nordic Flanges Group AB,Unknown,STO,SW
 NIBE-B,NIBE Industrier AB ser. B,Unknown,STO,SW
 NICA,Nanologica AB,Unknown,STO,SW
+NINFRA,Netelinfra Holding AB (publ),Unknown,STO,SW
 NIO,Nordic Iron Ore AB,Unknown,STO,SW
 NIVI-B,Nivika Fastigheter AB ser. B,Unknown,STO,SW
 NMAN,Nederman Holding AB,Unknown,STO,SW
@@ -575,7 +568,6 @@ SPACEN-B,Space Nord Invest AB ser. B,Unknown,STO,SW
 SPEONE,SpectrumOne AB,Unknown,STO,SW
 SPRINT,Sprint Bioscience AB,Unknown,STO,SW
 SSAB-A,SSAB AB ser. A,Unknown,STO,SW
-SSAB-B,SSAB AB ser. B,Unknown,STO,SW
 STAR-A,Starbreeze AB ser. A,Unknown,STO,SW
 STAR-B,Starbreeze AB ser. B,Unknown,STO,SW
 STE-A,Stora Enso Oyj ser. A,Unknown,STO,SW
@@ -593,7 +585,6 @@ SVEAF-B,Sveafastigheter AB,Unknown,STO,SW
 SVED-B,Svedbergs Group AB ser. B,Unknown,STO,SW
 SVEVIK,Svevik Industri AB,Unknown,STO,SW
 SVIK,Studsvik AB,Unknown,STO,SW
-SVOL-A,Svolder AB ser. A,Unknown,STO,SW
 SVOL-B,Svolder AB ser. B,Unknown,STO,SW
 SWEC-A,SWECO AB ser. A,Unknown,STO,SW
 SWEC-B,SWECO AB ser. B,Unknown,STO,SW
@@ -607,7 +598,6 @@ TEL2-A,Tele2 AB ser. A,Unknown,STO,SW
 TEL2-B,Tele2 AB ser. B,Unknown,STO,SW
 TELIA,Telia Company AB,Unknown,STO,SW
 TELLUS,Tellusgruppen AB,Unknown,STO,SW
-TELO,"TELO.ST,0P0000EH81,494",Unknown,STO,SW
 TEQ,Teqnion AB,Unknown,STO,SW
 TERNOR,Terranor Group AB,Unknown,STO,SW
 THULE,Thule Group AB,Unknown,STO,SW
@@ -662,6 +652,7 @@ WPTG-B,White Pearl Technology Group AB,Unknown,STO,SW
 WRV,WebRock Ventures AB,Unknown,STO,SW
 WSG,WS WeSports Group AB,Unknown,STO,SW
 WTW-A,Wall to Wall Group AB A,Unknown,STO,SW
+WYLD,Wyld Networks AB,Unknown,STO,SW
 XACT-NORDEN,XACT Norden (UCITS ETF),Unknown,STO,SW
 XANO-B,XANO Industri AB ser. B,Unknown,STO,SW
 XBRANE,Xbrane Biopharma AB,Unknown,STO,SW
